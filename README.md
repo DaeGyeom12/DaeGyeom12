@@ -19,9 +19,24 @@
 
 ## 핵심 요약
 
-| 수상 실적 | 프로젝트 | 집중 분야 | 거점 |
-| :--: | :--: | :--: | :--: |
-| **2건**<br><sub>우수상 · 특별상</sub> | **5건**<br><sub>AI · 백엔드 · 해양</sub> | **서버 · 자동화 시스템**<br><sub>개발 · 백엔드 · AI 서비스</sub> | **부산**<br><sub>2027.02 졸업</sub> |
+<table align="center">
+<thead>
+<tr>
+<th align="center" width="190">수상 실적</th>
+<th align="center" width="190">프로젝트</th>
+<th align="center" width="190">집중 분야</th>
+<th align="center" width="190">거점</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center" width="190"><strong>2건</strong><br><sub>우수상 · 특별상</sub></td>
+<td align="center" width="190"><strong>5건</strong><br><sub>AI · 백엔드 · 해양</sub></td>
+<td align="center" width="190"><strong>서버 · 자동화 시스템</strong><br><sub>개발 · 백엔드 · AI 서비스</sub></td>
+<td align="center" width="190"><strong>부산</strong><br><sub>2027.02 졸업</sub></td>
+</tr>
+</tbody>
+</table>
 
 ## 대표 프로젝트
 
