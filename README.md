@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=200&section=header&text=DaeGyeom%20You&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Computer%20Engineering%20%C2%B7%20Backend%20%C2%B7%20Smart%20Factory%20%C2%B7%20AI&descAlignY=58&descSize=16" alt="DaeGyeom You — Computer Engineering · Backend · Smart Factory · AI" />
+# 유대겸 (DaeGyeom You)
+
+<sub>Computer Engineering · Backend · Smart Factory · AI</sub>
 
 <br/>
 
@@ -56,8 +58,6 @@ location: "부산, 대한민국"
 ![Chrome Extension](https://img.shields.io/badge/Chrome_Extension_MV3-1e293b?style=flat-square&logo=googlechrome&logoColor=white)
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=120&section=footer" alt="" />
 
 <sub>부산, 대한민국 · 구조 있게 설계하고, 정성껏 배포합니다.</sub>
 
