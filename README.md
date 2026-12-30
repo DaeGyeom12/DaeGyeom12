@@ -4,7 +4,13 @@
 
 **동서대학교 컴퓨터공학과** · 부전공 부산공유대학 스마트해양모빌리티 · **2027.02 졸업**
 
-**[포트폴리오 바로가기 ↗](https://daegyeom12.github.io/)** · [프로젝트 아카이브 ↗](https://github.com/DaeGyeom12/dongseo-university) · 부산, 대한민국
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1400&color=2563EB&center=true&vCenter=true&width=520&height=32&lines=Server+%26+Automation+System+Developer;Backend+%C2%B7+Data+%C2%B7+AI+Service;Dongseo+Univ.+Computer+Engineering" alt="Server & Automation System Developer · Backend · Data · AI Service · Dongseo Univ. Computer Engineering" />
+
+<br>
+
+<a href="https://daegyeom12.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-2563EB?style=flat-square&logo=githubpages&logoColor=white" alt="PORTFOLIO" /></a>&nbsp;
+<a href="https://github.com/DaeGyeom12/dongseo-university"><img src="https://img.shields.io/badge/ARCHIVE-0F172A?style=flat-square&logo=github&logoColor=white" alt="ARCHIVE" /></a>&nbsp;
+<img src="https://img.shields.io/badge/BUSAN,_KR-475569?style=flat-square&logo=googlemaps&logoColor=white" alt="BUSAN, KR" />
 
 </div>
 
@@ -26,6 +32,12 @@
 
 ## 기술 스택
 
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,fastapi,mysql,docker,git,github,opencv,grafana&theme=light&perline=8" alt="Python, FastAPI, MySQL, Docker, Git, GitHub, OpenCV, Grafana" />
+
+</div>
+
 | 구분 | 기술 스택 |
 | :-- | :-- |
 | **Backend & Infra** | `Python` `FastAPI` `SQLAlchemy` `MySQL 8.0` `Docker Compose` `Git` `GitHub` |
@@ -33,6 +45,10 @@
 | **Web / Extension** | `Chrome Extension (MV3)` |
 
 <div align="center">
+
+<img src="https://streak-stats.demolab.com?user=DaeGyeom12&hide_border=true&locale=ko&background=FFFFFF00&stroke=DBEAFE&ring=2563EB&fire=2563EB&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=2563EB&sideLabels=475569&dates=94A3B8" alt="GitHub Streak Stats" />
+
+<br>
 
 <sub>부산, 대한민국 · 구조 있게 설계하고, 정성껏 배포합니다.</sub>
 
