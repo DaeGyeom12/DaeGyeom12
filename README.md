@@ -8,7 +8,7 @@
 
 <br>
 
-<a href="https://daegyeom12.github.io/"><img src="https://img.shields.io/badge/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4-2563EB?style=for-the-badge&logo=githubpages&logoColor=white" alt="포트폴리오" height="42" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://daegyeom12.github.io/"><img src="https://img.shields.io/badge/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="포트폴리오" height="42" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/DaeGyeom12/dongseo-university"><img src="https://img.shields.io/badge/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8_%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="프로젝트 아카이브" height="42" /></a>
 
 <br>
