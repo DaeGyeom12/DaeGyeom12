@@ -1,36 +1,38 @@
 <div align="center">
 
-# Hi, I'm DaeGyeom You (유대겸)
+# 안녕하세요, 유대겸입니다
 
-**Computer Engineering, Dongseo University** · *Smart Maritime Mobility minor* · *Class of 2027.02*
+**동서대학교 컴퓨터공학과** · *부전공: 스마트해양모빌리티* · *2027년 2월 졸업 예정*
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-daegyeom12.github.io-38bdf8?style=for-the-badge)](https://daegyeom12.github.io/)
-[![Project Archive](https://img.shields.io/badge/PROJECT_ARCHIVE-dongseo--university-34d399?style=for-the-badge)](https://github.com/DaeGyeom12/dongseo-university)
+[![포트폴리오](https://img.shields.io/badge/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4-daegyeom12.github.io-38bdf8?style=for-the-badge)](https://daegyeom12.github.io/)
+[![프로젝트 아카이브](https://img.shields.io/badge/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C-dongseo--university-34d399?style=for-the-badge)](https://github.com/DaeGyeom12/dongseo-university)
+
+### 👉 [라이브 포트폴리오 홈페이지 바로가기 — daegyeom12.github.io](https://daegyeom12.github.io/)
 
 </div>
 
 ---
 
-### About me
+### 소개
 
-- Computer Engineering student at **Dongseo University** (minor in **Smart Maritime Mobility**), graduating **Feb 2027**.
-- Interested in **Backend / Server**, **System & Security**, and **AI Services** — comfortable turning sensor data, video, and web data into working systems.
-- Preparing for software roles in the Busan IT scene.
+- **동서대학교 컴퓨터공학과**에 재학 중이며 **스마트해양모빌리티**를 부전공하고 있습니다. 2027년 2월 졸업 예정입니다.
+- 관심 분야는 **백엔드 / 서버**, **시스템 · 보안**, **AI 서비스**입니다. 센서 데이터와 영상, 웹 데이터를 실제로 동작하는 시스템으로 만드는 일을 좋아합니다.
+- 부산 IT 분야의 개발자로 취업을 준비하고 있습니다.
 
-### Featured Projects
+### 대표 프로젝트
 
-| # | Project | Summary | Stack | When · Team |
+| # | 프로젝트 | 요약 | 기술 스택 | 기간 · 팀 |
 | --- | --- | --- | --- | --- |
-| 01 | [PBL 헬리케리어 — Autonomous Vessel Buoy Detection](https://github.com/DaeGyeom12/dongseo-university/tree/main/01_PBL_%ED%97%AC%EB%A6%AC%EC%BC%80%EB%A6%AC%EC%96%B4_%EB%B6%80%ED%91%9C_%EA%B0%9D%EC%B2%B4%EC%9D%B8%EC%8B%9D) | Quantitative comparison of YOLOv5 vs. OpenCV (HSV + contour) on 3,000 frames of 1920×1080@30fps sea footage — **96.2% vs. 61.4%** detection success | Python, YOLOv5, OpenCV, NVIDIA GPU | 2025.12 · Team 헬리케리어 (Team Lead) |
-| 02 | [이래가꼬 — MCT Drill Machine Tool-Life Prediction](https://github.com/DaeGyeom12/dongseo-university/tree/main/%EC%9D%B4%EB%9E%98%EA%B0%80%EA%BC%AC%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%28%ED%90%81%EB%8B%B9%ED%8C%80%29) | Sensor-driven tool remaining-life model: current + vibration features (STFT, peak/RMS/crest factor) → **LSTM Autoencoder**, live Grafana dashboard — RMSE 131.89 · R² 0.9463 · **Busan Venture Business Association Excellence Award** | Python, STFT, LSTM Autoencoder, Fanuc Controller, Grafana | 2025.06 · Team 퐁당 |
-| 03 | [Graduation Thesis — Personalized Comment Filtering Chrome Extension](https://github.com/DaeGyeom12/dongseo-university/tree/main/03_%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8_%EA%B0%9C%EC%9D%B8%ED%99%94_%EB%8C%93%EA%B8%80_%ED%95%84%ED%84%B0%EB%A7%81) | Real-time keyword-based blurring of YouTube / Naver News comments — Manifest V3 extension + FastAPI backend + MySQL 8.0 on Docker Compose — **Show Me The Dongseo AI Special Award** | Chrome Extension, FastAPI, SQLAlchemy, MySQL 8.0, Docker Compose | 2025.11 · Thesis (with 고태희, advisor 이병국) |
-| 04 | [Laos Forest Protection Drone AI](https://github.com/DaeGyeom12/dongseo-university/tree/main/04_%EB%9D%BC%EC%98%A4%EC%8A%A4_%EC%82%B0%EB%A6%BC%EB%B3%B4%ED%98%B8_%EB%93%9C%EB%A1%A0_AI) | Balloon-drone forest monitoring system with RGB / thermal / SAR sensors and YOLOv8-Fire for smoke & illegal-logging detection — target detection time **5 hours → 10 minutes** | YOLOv8-Fire, Balloon Drone, RGB / Thermal / SAR, Edge (RTX 3000) | 2025.06 · Team 퐁당 |
+| 01 | [PBL 헬리케리어 — 자율운항선박 부표 객체 인식](https://github.com/DaeGyeom12/dongseo-university/tree/main/01_PBL_%ED%97%AC%EB%A6%AC%EC%BC%80%EB%A6%AC%EC%96%B4_%EB%B6%80%ED%91%9C_%EA%B0%9D%EC%B2%B4%EC%9D%B8%EC%8B%9D) | 해상 영상 3,000프레임(1920×1080@30fps)으로 YOLOv5와 OpenCV(HSV + 윤곽선)를 정량 비교 — **인식 성공률 96.2% vs 61.4%** | Python, YOLOv5, OpenCV, NVIDIA GPU | 2025.12 · 팀 헬리케리어 (팀장) |
+| 02 | [이래가꼬 — MCT 드릴가공 공구수명 예측](https://github.com/DaeGyeom12/dongseo-university/tree/main/%EC%9D%B4%EB%9E%98%EA%B0%80%EA%BC%AC%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%28%ED%90%81%EB%8B%B9%ED%8C%80%29) | 센서 기반 공구 잔여수명 예측 모델: 전류·진동 특징(STFT, 피크/RMS/파고율) → **LSTM Autoencoder**, Grafana 실시간 대시보드 — RMSE 131.89 · R² 0.9463 · **부산벤처기업협회 우수상** | Python, STFT, LSTM Autoencoder, Fanuc 컨트롤러, Grafana | 2025.06 · 팀 퐁당 |
+| 03 | [졸업논문 — 개인 맞춤형 댓글 필터링 Chrome 확장 프로그램](https://github.com/DaeGyeom12/dongseo-university/tree/main/03_%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8_%EA%B0%9C%EC%9D%B8%ED%99%94_%EB%8C%93%EA%B8%80_%ED%95%84%ED%84%B0%EB%A7%81) | YouTube·네이버 뉴스 댓글을 금칙어 기반으로 실시간 블러 처리 — Manifest V3 확장 프로그램 + FastAPI 백엔드 + Docker Compose 기반 MySQL 8.0 — **쇼미더동서AI 특별상** | Chrome Extension, FastAPI, SQLAlchemy, MySQL 8.0, Docker Compose | 2025.11 · 졸업논문 (공동연구 고태희, 지도교수 이병국) |
+| 04 | [라오스 산림 보호 드론 AI](https://github.com/DaeGyeom12/dongseo-university/tree/main/04_%EB%9D%BC%EC%98%A4%EC%8A%A4_%EC%82%B0%EB%A6%BC%EB%B3%B4%ED%98%B8_%EB%93%9C%EB%A1%A0_AI) | RGB·열화상·SAR 센서와 YOLOv8-Fire로 연기·불법벌목을 감지하는 풍선 드론 산림 모니터링 시스템 — 목표 탐지 시간 **5시간 → 10분** | YOLOv8-Fire, 풍선 드론, RGB·열화상·SAR, 엣지(RTX 3000) | 2025.06 · 팀 퐁당 |
 
-### Focus
+### 관심 분야
 
-`Backend / Server` · `System & Security` · `AI Services`
+`백엔드 / 서버` · `시스템 · 보안` · `AI 서비스`
 
-### Tech I work with
+### 기술 스택
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
@@ -38,12 +40,17 @@
 ![Docker](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![YOLO](https://img.shields.io/badge/YOLOv5_%2F_YOLOv8-111F68?style=flat-square)
+![LSTM Autoencoder](https://img.shields.io/badge/LSTM_Autoencoder-0EA5E9?style=flat-square)
+![STFT](https://img.shields.io/badge/STFT-6366F1?style=flat-square)
 ![Chrome Extension](https://img.shields.io/badge/Chrome_Extension_MV3-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 
-### Links
+백엔드·서버는 Python과 FastAPI, MySQL, Docker Compose로, 데이터 처리·AI는 OpenCV, YOLOv5/YOLOv8, LSTM Autoencoder, STFT로 다뤄 왔습니다. 브라우저 확장 프로그램(Chrome Extension, Manifest V3)과 Grafana 대시보드 구축 경험도 있습니다.
 
-- **Live portfolio** — [daegyeom12.github.io](https://daegyeom12.github.io/)
-- **Project archive** — [github.com/DaeGyeom12/dongseo-university](https://github.com/DaeGyeom12/dongseo-university)
+### 링크
 
-<div align="center"><sub>Busan, KR · building with structure, shipping with care.</sub></div>
+- **라이브 포트폴리오** — [daegyeom12.github.io](https://daegyeom12.github.io/)
+- **프로젝트 아카이브** — [github.com/DaeGyeom12/dongseo-university](https://github.com/DaeGyeom12/dongseo-university)
+- **깃허브** — [github.com/DaeGyeom12](https://github.com/DaeGyeom12)
+
+<div align="center"><sub>부산, 대한민국 · 구조 있게 설계하고, 정성껏 배포합니다.</sub></div>
