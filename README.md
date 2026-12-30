@@ -27,6 +27,7 @@
 | 02 | [이래가꼬 — MCT 드릴가공 공구수명 예측](https://github.com/DaeGyeom12/dongseo-university/tree/main/%EC%9D%B4%EB%9E%98%EA%B0%80%EA%BC%AC%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%28%ED%90%81%EB%8B%B9%ED%8C%80%29) | 센서 기반 공구 잔여수명 예측 모델: 전류·진동 특징(STFT, 피크/RMS/파고율) → **LSTM Autoencoder**, Grafana 실시간 대시보드 — RMSE 131.89 · R² 0.9463 · **부산벤처기업협회 우수상** | Python, STFT, LSTM Autoencoder, Fanuc 컨트롤러, Grafana | 2025.06 · 팀 퐁당 |
 | 03 | [졸업논문 — 개인 맞춤형 댓글 필터링 Chrome 확장 프로그램](https://github.com/DaeGyeom12/dongseo-university/tree/main/03_%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8_%EA%B0%9C%EC%9D%B8%ED%99%94_%EB%8C%93%EA%B8%80_%ED%95%84%ED%84%B0%EB%A7%81) | YouTube·네이버 뉴스 댓글을 금칙어 기반으로 실시간 블러 처리 — Manifest V3 확장 프로그램 + FastAPI 백엔드 + Docker Compose 기반 MySQL 8.0 — **쇼미더동서AI 특별상** | Chrome Extension, FastAPI, SQLAlchemy, MySQL 8.0, Docker Compose | 2025.11 · 졸업논문 (공동연구 고태희, 지도교수 이병국) |
 | 04 | [라오스 산림 보호 드론 AI](https://github.com/DaeGyeom12/dongseo-university/tree/main/04_%EB%9D%BC%EC%98%A4%EC%8A%A4_%EC%82%B0%EB%A6%BC%EB%B3%B4%ED%98%B8_%EB%93%9C%EB%A1%A0_AI) | RGB·열화상·SAR 센서와 YOLOv8-Fire로 연기·불법벌목을 감지하는 풍선 드론 산림 모니터링 시스템 — 목표 탐지 시간 **5시간 → 10분** | YOLOv8-Fire, 풍선 드론, RGB·열화상·SAR, 엣지(RTX 3000) | 2025.06 · 팀 퐁당 |
+| 05 | [AI를 사용한 스마트 연료 효율 시스템](https://github.com/DaeGyeom12/dongseo-university) | 한나라호·한바다호 운항 데이터와 기관엔진 모니터링 데이터를 분석해 선박 속도 분포·이동 경로를 시각화하고 **최적 RPM 140~150**과 연료 소모량(140 RPM 0.528 ㎘/h 대 150 RPM 0.654 ㎘/h) 근거로 데이터 수집·전처리·연료 절감 알고리즘·실시간 제어·피드백까지의 시스템 구조를 제안 | Python, Matplotlib, AIS 데이터, 데이터 시각화 | 2024.11 · 동서대학교 컴퓨터공학과 팀 프로젝트 |
 
 ### 관심 분야
 
