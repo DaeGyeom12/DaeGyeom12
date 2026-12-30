@@ -8,9 +8,13 @@
 
 <br>
 
-<a href="https://daegyeom12.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-2563EB?style=flat-square&logo=githubpages&logoColor=white" alt="PORTFOLIO" /></a>&nbsp;
-<a href="https://github.com/DaeGyeom12/dongseo-university"><img src="https://img.shields.io/badge/ARCHIVE-0F172A?style=flat-square&logo=github&logoColor=white" alt="ARCHIVE" /></a>&nbsp;
-<img src="https://img.shields.io/badge/BUSAN,_KR-475569?style=flat-square&logo=googlemaps&logoColor=white" alt="BUSAN, KR" />
+<a href="https://daegyeom12.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO_%EB%B0%94%EB%A1%9C%EA%B0%80%EA%B8%B0-2563EB?style=for-the-badge&logo=githubpages&logoColor=white" alt="PORTFOLIO 바로가기" height="42" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/DaeGyeom12/dongseo-university"><img src="https://img.shields.io/badge/ARCHIVE-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="ARCHIVE" height="42" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://img.shields.io/badge/BUSAN,_KR-475569?style=for-the-badge&logo=googlemaps&logoColor=white" alt="BUSAN, KR" height="42" />
+
+<br>
+
+<sub>**👉 [daegyeom12.github.io](https://daegyeom12.github.io/) — 프로젝트 · 수상 · 기술 스택 한눈에 보기**</sub>
 
 </div>
 
