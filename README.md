@@ -64,10 +64,6 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=DaeGyeom12&hide_border=true&locale=ko&background=FFFFFF00&stroke=DBEAFE&ring=2563EB&fire=2563EB&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=2563EB&sideLabels=475569&dates=94A3B8" alt="GitHub Streak Stats" />
-
-<br>
-
 <sub>부산, 대한민국 · 구조 있게 설계하고, 정성껏 배포합니다.</sub>
 
 </div>
